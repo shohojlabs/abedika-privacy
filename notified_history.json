@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:49:37+06:00",
+  "updatedAt": "2026-12-20T17:51:18+06:00",
   "notified": [
     "a",
     "acc",
@@ -46,6 +46,7 @@
     "digctg",
     "digraj",
     "divcombsl",
+    "djmu",
     "dme",
     "dphe",
     "english",
@@ -107,6 +108,7 @@
     "t:dcofficeshariatpur",
     "t:deputycommissionerofficenoakhali",
     "t:directorateofinspectiondhaka",
+    "t:directorateofjulymassuprising",
     "t:directorateofmadrashaeducation",
     "t:districtcouncilkushtia",
     "t:fenidistric",
@@ -182,6 +184,7 @@
     "digctg": "2026-12-19",
     "digraj": "2026-12-19",
     "divcombsl": "2026-12-19",
+    "djmu": "2026-12-20",
     "dme": "2026-12-19",
     "dphe": "2026-12-19",
     "english": "2026-12-19",
@@ -243,6 +246,7 @@
     "t:dcofficeshariatpur": "2026-12-19",
     "t:deputycommissionerofficenoakhali": "2026-12-19",
     "t:directorateofinspectiondhaka": "2026-12-19",
+    "t:directorateofjulymassuprising": "2026-12-20",
     "t:directorateofmadrashaeducation": "2026-12-19",
     "t:districtcouncilkushtia": "2026-12-19",
     "t:fenidistric": "2026-12-19",
@@ -284,6 +288,13 @@
       "url": "https://biam.teletalk.com.bd/biam2026/",
       "deadline": "",
       "startDate": "",
+      "posts": 62,
+      "checkedAt": "2026-12-20"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/1019?jobId=15569": {
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "deadline": "2026-12-24",
+      "startDate": "2026-12-01",
       "posts": 62,
       "checkedAt": "2026-12-20"
     },
@@ -329,6 +340,13 @@
       "posts": 2,
       "checkedAt": "2026-12-20"
     },
+    "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15432": {
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-30",
+      "startDate": "2026-11-30",
+      "posts": 69,
+      "checkedAt": "2026-12-20"
+    },
     "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15453": {
       "url": "https://pmgcc.teletalk.com.bd/",
       "deadline": "",
@@ -341,6 +359,13 @@
       "deadline": "",
       "startDate": "",
       "posts": 69,
+      "checkedAt": "2026-12-20"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/1182?jobId=15510": {
+      "url": "https://katax.teletalk.com.bd/",
+      "deadline": "2026-12-20",
+      "startDate": "2026-11-30",
+      "posts": 5,
       "checkedAt": "2026-12-20"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1182?jobId=15512": {
@@ -366,8 +391,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1185?jobId=15623": {
       "url": "https://ndr.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-23",
+      "startDate": "2026-12-03",
       "posts": 17,
       "checkedAt": "2026-12-20"
     },
@@ -387,8 +412,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1189?jobId=15684": {
       "url": "https://minlandir.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2027-01-12",
+      "startDate": "2026-12-13",
       "posts": 1,
       "checkedAt": "2026-12-20"
     },
@@ -413,10 +438,24 @@
       "posts": 2,
       "checkedAt": "2026-12-20"
     },
+    "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15844": {
+      "url": "https://djmu.teletalk.com.bd/",
+      "deadline": "2027-01-20",
+      "startDate": "2026-12-20",
+      "posts": 6,
+      "checkedAt": "2026-12-20"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15835": {
+      "url": "https://ciid.teletalk.com.bd/",
+      "deadline": "2027-01-19",
+      "startDate": "2026-12-21",
+      "posts": 9,
+      "checkedAt": "2026-12-20"
+    },
     "https://alljobs.teletalk.com.bd/jobs/government/277?jobId=15410": {
       "url": "https://biwtc.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-24",
+      "startDate": "2026-11-25",
       "posts": 4,
       "checkedAt": "2026-12-20"
     },
@@ -471,8 +510,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/471?jobId=15395": {
       "url": "https://dcrangamati.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-21",
+      "startDate": "2026-11-23",
       "posts": 1,
       "checkedAt": "2026-12-20"
     },
@@ -498,6 +537,13 @@
       "checkedAt": "2026-12-20"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/559?jobId=15656": {
+      "url": "https://dcnarail.teletalk.com.bd/",
+      "deadline": "2027-01-08",
+      "startDate": "2026-12-09",
+      "posts": 5,
+      "checkedAt": "2026-12-20"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/559?jobId=15658": {
       "url": "https://dcnarail.teletalk.com.bd/",
       "deadline": "2027-01-08",
       "startDate": "2026-12-09",
@@ -541,8 +587,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/610?jobId=15688": {
       "url": "https://dcnoakhali.teletalk.com.bd/dcnoakhali202611/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2027-01-14",
+      "startDate": "2026-12-15",
       "posts": 2,
       "checkedAt": "2026-12-20"
     },
@@ -555,8 +601,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/627?jobId=15506": {
       "url": "https://msw.teletalk.com.bd/msw2026/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-20",
+      "startDate": "2026-11-30",
       "posts": 7,
       "checkedAt": "2026-12-20"
     },
@@ -618,8 +664,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/761?jobId=15501": {
       "url": "https://tax9.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-20",
+      "startDate": "2026-11-30",
       "posts": 2,
       "checkedAt": "2026-12-20"
     },
@@ -651,17 +697,24 @@
       "posts": 4,
       "checkedAt": "2026-12-20"
     },
+    "https://alljobs.teletalk.com.bd/jobs/government/827?jobId=15400": {
+      "url": "https://divcombsl.teletalk.com.bd/",
+      "deadline": "2026-12-24",
+      "startDate": "2026-11-25",
+      "posts": 4,
+      "checkedAt": "2026-12-20"
+    },
     "https://alljobs.teletalk.com.bd/jobs/government/848?jobId=15664": {
       "url": "https://ccb.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2027-01-05",
+      "startDate": "2026-12-14",
       "posts": 4,
       "checkedAt": "2026-12-20"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/880?jobId=15393": {
       "url": "https://bepza.teletalk.com.bd/bepza202611/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-24",
+      "startDate": "2026-11-24",
       "posts": 3,
       "checkedAt": "2026-12-20"
     },
@@ -674,8 +727,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/891?jobId=15636": {
       "url": "https://sylvat.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-28",
+      "startDate": "2026-12-06",
       "posts": 2,
       "checkedAt": "2026-12-20"
     },
@@ -716,8 +769,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/988?jobId=15430": {
       "url": "https://tax24.teletalk.com.bd/tax24_2026/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-21",
+      "startDate": "2026-12-01",
       "posts": 6,
       "checkedAt": "2026-12-20"
     }
