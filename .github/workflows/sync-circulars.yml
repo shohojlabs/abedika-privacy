@@ -1,0 +1,45 @@
+name: Sync Direct Teletalk Circulars & FCM Push
+
+on:
+  schedule:
+    # Runs automatically every 3 hours (8 times/day) — 100% hands-off
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies (Playwright + requests + FCM auth)
+        run: |
+          pip install --no-cache-dir requests beautifulsoup4 google-auth playwright
+          python -m playwright install chromium
+
+      - name: Sync direct Teletalk circulars & trigger FCM push
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+        run: python sync_circulars.py
+
+      - name: Commit updated circulars.json if changed
+        run: |
+          git config user.name "Abedika Bot"
+          git config user.email "bot@shohojlabs.local"
+          git add circulars.json notified_history.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto-sync direct Teletalk circulars"
+            git push
+          fi
