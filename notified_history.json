@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:41:44+06:00",
+  "updatedAt": "2026-12-21T03:38:32+06:00",
   "notified": [
     "a",
     "acc",
@@ -437,8 +437,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15834": {
       "url": "https://ciid.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2027-01-19",
+      "startDate": "2026-12-21",
       "posts": 9,
       "checkedAt": "2026-12-21"
     },
