@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:51:18+06:00",
+  "updatedAt": "2026-12-20T18:36:01+06:00",
   "notified": [
     "a",
     "acc",
@@ -370,8 +370,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1182?jobId=15512": {
       "url": "https://katax.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-20",
+      "startDate": "2026-11-30",
       "posts": 5,
       "checkedAt": "2026-12-20"
     },
