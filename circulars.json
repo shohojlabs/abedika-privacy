@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-21T00:39:28+06:00",
+  "updatedAt": "2026-12-21T06:57:20+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -69,6 +69,22 @@
       "startDate": "2026-12-01",
       "deadline": "2026-12-21",
       "posts": 6,
+      "pinned": false,
+      "isUpcoming": false,
+      "isLive": true
+    },
+    {
+      "badge": "TA",
+      "domain": "taxeszone10.teletalk.com.bd",
+      "url": "https://taxeszone10.teletalk.com.bd/",
+      "code": "TAXESZONE10",
+      "bnTitle": "Taxes Zone-10,Dhaka (TAX10)",
+      "enTitle": "Taxes Zone-10,Dhaka (TAX10)",
+      "bnSub": "শেষ: ২১ ডিসে • taxeszone10.teletalk.com.bd",
+      "enSub": "Ends: 21 Dec • taxeszone10.teletalk.com.bd",
+      "startDate": "2026-12-21",
+      "deadline": "2026-12-21",
+      "posts": 0,
       "pinned": false,
       "isUpcoming": false,
       "isLive": true
@@ -896,6 +912,18 @@
       "url": "https://tax24.teletalk.com.bd/tax24_2026/"
     },
     {
+      "id": "dl_taxeszone10_2026-12-21",
+      "category": "deadline",
+      "code": "TAXESZONE10",
+      "bnTitle": "Taxes Zone-10,Dhaka (TAX10) — সময় শেষের পথে",
+      "enTitle": "Taxes Zone-10,Dhaka (TAX10) — Closing Soon",
+      "bnBody": "আবেদনের শেষ তারিখ: ২১ ডিসে (আজই শেষ!)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 21 Dec (Ends today!). Tap to apply.",
+      "timeBn": "আজই শেষ!",
+      "timeEn": "Ends today!",
+      "url": "https://taxeszone10.teletalk.com.bd/"
+    },
+    {
       "id": "dl_syltax_2026-12-22",
       "category": "deadline",
       "code": "SYLTAX",
@@ -1016,6 +1044,18 @@
       "url": "https://tax24.teletalk.com.bd/tax24_2026/"
     },
     {
+      "id": "live_93eaf2f9b7",
+      "category": "circular",
+      "code": "TAXESZONE10",
+      "bnTitle": "Taxes Zone-10,Dhaka (TAX10)",
+      "enTitle": "Taxes Zone-10,Dhaka (TAX10)",
+      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • শেষ: ২১ ডিসে • taxeszone10.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Active recruitment circular • Ends: 21 Dec • taxeszone10.teletalk.com.bd. Tap to open official portal.",
+      "timeBn": "২১ ডিসে",
+      "timeEn": "21 Dec",
+      "url": "https://taxeszone10.teletalk.com.bd/"
+    },
+    {
       "id": "live_78011f3374",
       "category": "circular",
       "code": "SYLTAX",
@@ -1134,30 +1174,6 @@
       "timeBn": "২১ ডিসে",
       "timeEn": "21 Dec",
       "url": "https://pmgcc.teletalk.com.bd/"
-    },
-    {
-      "id": "live_9eaa3c2d7e",
-      "category": "circular",
-      "code": "TAX8",
-      "bnTitle": "Tax Zone-8 (TAX8)",
-      "enTitle": "Tax Zone-8 (TAX8)",
-      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬টি পদ • শেষ: ৩০ ডিসে • tax8.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Active recruitment circular • 6 openings • Ends: 30 Dec • tax8.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২১ ডিসে",
-      "timeEn": "21 Dec",
-      "url": "https://tax8.teletalk.com.bd/"
-    },
-    {
-      "id": "live_d489702161",
-      "category": "circular",
-      "code": "ACC",
-      "bnTitle": "দুর্নীতি দমন কমিশন (ACC)",
-      "enTitle": "Anti-Corruption Commission(ACC)",
-      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৪০টি পদ • শেষ: ৩১ ডিসে • acc.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Active recruitment circular • 40 openings • Ends: 31 Dec • acc.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২১ ডিসে",
-      "timeEn": "21 Dec",
-      "url": "https://acc.teletalk.com.bd/acc_2026/"
     }
   ]
 }
