@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:48:11+06:00",
+  "updatedAt": "2026-12-21T21:43:18+06:00",
   "notified": [
     "a",
     "acc",
@@ -449,6 +449,13 @@
       "posts": 9,
       "checkedAt": "2026-12-20"
     },
+    "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15836": {
+      "url": "https://ciid.teletalk.com.bd/",
+      "deadline": "",
+      "startDate": "",
+      "posts": 9,
+      "checkedAt": "2026-12-21"
+    },
     "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15839": {
       "url": "https://ciid.teletalk.com.bd/",
       "deadline": "2027-01-19",
@@ -749,6 +756,13 @@
       "startDate": "",
       "posts": 14,
       "checkedAt": "2026-12-19"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15781": {
+      "url": "https://bbs.teletalk.com.bd/",
+      "deadline": "2026-12-31",
+      "startDate": "2026-12-17",
+      "posts": 17,
+      "checkedAt": "2026-12-21"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15794": {
       "url": "https://bbs.teletalk.com.bd/",
