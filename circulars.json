@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-22T00:36:33+06:00",
+  "updatedAt": "2026-12-23T00:37:28+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -24,22 +24,6 @@
       "pinned": true,
       "isUpcoming": false,
       "isLive": false
-    },
-    {
-      "badge": "SY",
-      "domain": "syltax.teletalk.com.bd",
-      "url": "https://syltax.teletalk.com.bd/",
-      "code": "SYLTAX",
-      "bnTitle": "Taxes Zone Sylhet(SYLTAX)",
-      "enTitle": "Taxes Zone Sylhet(SYLTAX)",
-      "bnSub": "৬টি পদ • শেষ: ২২ ডিসে • syltax.teletalk.com.bd",
-      "enSub": "6 openings • Ends: 22 Dec • syltax.teletalk.com.bd",
-      "startDate": "2026-12-02",
-      "deadline": "2026-12-22",
-      "posts": 6,
-      "pinned": false,
-      "isUpcoming": false,
-      "isLive": true
     },
     {
       "badge": "NDR",
@@ -828,27 +812,15 @@
   ],
   "notifications": [
     {
-      "id": "dl_syltax_2026-12-22",
-      "category": "deadline",
-      "code": "SYLTAX",
-      "bnTitle": "Taxes Zone Sylhet(SYLTAX) — সময় শেষের পথে",
-      "enTitle": "Taxes Zone Sylhet(SYLTAX) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২২ ডিসে (আজই শেষ!)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 22 Dec (Ends today!). Tap to apply.",
-      "timeBn": "আজই শেষ!",
-      "timeEn": "Ends today!",
-      "url": "https://syltax.teletalk.com.bd/"
-    },
-    {
       "id": "dl_ndr_2026-12-23",
       "category": "deadline",
       "code": "NDR",
       "bnTitle": "জাতীয় নিরাপত্তা গোয়েন্দা (NSI) — সময় শেষের পথে",
       "enTitle": "National Security Intelligence (NSI) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৩ ডিসে (মাত্র ১ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 23 Dec (1 day(s) left). Tap to apply.",
-      "timeBn": "মাত্র ১ দিন বাকি",
-      "timeEn": "1 day(s) left",
+      "bnBody": "আবেদনের শেষ তারিখ: ২৩ ডিসে (আজই শেষ!)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 23 Dec (Ends today!). Tap to apply.",
+      "timeBn": "আজই শেষ!",
+      "timeEn": "Ends today!",
       "url": "https://ndr.teletalk.com.bd/"
     },
     {
@@ -857,10 +829,10 @@
       "code": "TAX23",
       "bnTitle": "Taxes Zone-23, Dhaka(TAX23) — সময় শেষের পথে",
       "enTitle": "Taxes Zone-23, Dhaka(TAX23) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৩ ডিসে (মাত্র ১ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 23 Dec (1 day(s) left). Tap to apply.",
-      "timeBn": "মাত্র ১ দিন বাকি",
-      "timeEn": "1 day(s) left",
+      "bnBody": "আবেদনের শেষ তারিখ: ২৩ ডিসে (আজই শেষ!)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 23 Dec (Ends today!). Tap to apply.",
+      "timeBn": "আজই শেষ!",
+      "timeEn": "Ends today!",
       "url": "https://tax23.teletalk.com.bd/tax23_2026/"
     },
     {
@@ -869,10 +841,10 @@
       "code": "BEPZA",
       "bnTitle": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ (BEPZA) — সময় শেষের পথে",
       "enTitle": "Bangladesh Export Processing Zones Authority(BEPZA) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৪ ডিসে (মাত্র ২ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 24 Dec (2 day(s) left). Tap to apply.",
-      "timeBn": "মাত্র ২ দিন বাকি",
-      "timeEn": "2 day(s) left",
+      "bnBody": "আবেদনের শেষ তারিখ: ২৪ ডিসে (মাত্র ১ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 24 Dec (1 day(s) left). Tap to apply.",
+      "timeBn": "মাত্র ১ দিন বাকি",
+      "timeEn": "1 day(s) left",
       "url": "https://bepza.teletalk.com.bd/bepza202611/"
     },
     {
@@ -881,10 +853,10 @@
       "code": "BIAM",
       "bnTitle": "বিয়াম ফাউন্ডেশন (BIAM) — সময় শেষের পথে",
       "enTitle": "Bangladesh Institute of Administration and Management Foundation(BIAM) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৪ ডিসে (মাত্র ২ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 24 Dec (2 day(s) left). Tap to apply.",
-      "timeBn": "মাত্র ২ দিন বাকি",
-      "timeEn": "2 day(s) left",
+      "bnBody": "আবেদনের শেষ তারিখ: ২৪ ডিসে (মাত্র ১ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 24 Dec (1 day(s) left). Tap to apply.",
+      "timeBn": "মাত্র ১ দিন বাকি",
+      "timeEn": "1 day(s) left",
       "url": "https://biam.teletalk.com.bd/biam2026/"
     },
     {
@@ -893,10 +865,10 @@
       "code": "BIWTC",
       "bnTitle": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্পোরেশন (BIWTC) — সময় শেষের পথে",
       "enTitle": "Bangladesh Inland Water Transport Corporation BIWTC — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৪ ডিসে (মাত্র ২ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 24 Dec (2 day(s) left). Tap to apply.",
-      "timeBn": "মাত্র ২ দিন বাকি",
-      "timeEn": "2 day(s) left",
+      "bnBody": "আবেদনের শেষ তারিখ: ২৪ ডিসে (মাত্র ১ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 24 Dec (1 day(s) left). Tap to apply.",
+      "timeBn": "মাত্র ১ দিন বাকি",
+      "timeEn": "1 day(s) left",
       "url": "https://biwtc.teletalk.com.bd/"
     },
     {
@@ -905,10 +877,10 @@
       "code": "DIVCOMBSL",
       "bnTitle": "বিভাগীয় কমিশনারের কার্যালয়, বরিশাল — সময় শেষের পথে",
       "enTitle": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৪ ডিসে (মাত্র ২ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 24 Dec (2 day(s) left). Tap to apply.",
-      "timeBn": "মাত্র ২ দিন বাকি",
-      "timeEn": "2 day(s) left",
+      "bnBody": "আবেদনের শেষ তারিখ: ২৪ ডিসে (মাত্র ১ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 24 Dec (1 day(s) left). Tap to apply.",
+      "timeBn": "মাত্র ১ দিন বাকি",
+      "timeEn": "1 day(s) left",
       "url": "https://divcombsl.teletalk.com.bd/"
     },
     {
@@ -917,23 +889,11 @@
       "code": "CSSYLHET",
       "bnTitle": "সিভিল সার্জনের কার্যালয়, সিলেট — সময় শেষের পথে",
       "enTitle": "Civil Surgeon Office, Sylhet (CSSYLHET) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৫ ডিসে (মাত্র ৩ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 25 Dec (3 day(s) left). Tap to apply.",
-      "timeBn": "মাত্র ৩ দিন বাকি",
-      "timeEn": "3 day(s) left",
+      "bnBody": "আবেদনের শেষ তারিখ: ২৫ ডিসে (মাত্র ২ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 25 Dec (2 day(s) left). Tap to apply.",
+      "timeBn": "মাত্র ২ দিন বাকি",
+      "timeEn": "2 day(s) left",
       "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/"
-    },
-    {
-      "id": "live_78011f3374",
-      "category": "circular",
-      "code": "SYLTAX",
-      "bnTitle": "Taxes Zone Sylhet(SYLTAX)",
-      "enTitle": "Taxes Zone Sylhet(SYLTAX)",
-      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬টি পদ • শেষ: ২২ ডিসে • syltax.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Active recruitment circular • 6 openings • Ends: 22 Dec • syltax.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
-      "url": "https://syltax.teletalk.com.bd/"
     },
     {
       "id": "live_2c02958299",
@@ -943,8 +903,8 @@
       "enTitle": "National Security Intelligence (NSI)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১৭টি পদ • শেষ: ২৩ ডিসে • ndr.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 17 openings • Ends: 23 Dec • ndr.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://ndr.teletalk.com.bd/"
     },
     {
@@ -955,8 +915,8 @@
       "enTitle": "Taxes Zone-23, Dhaka(TAX23)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৭টি পদ • শেষ: ২৩ ডিসে • tax23.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 7 openings • Ends: 23 Dec • tax23.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://tax23.teletalk.com.bd/tax23_2026/"
     },
     {
@@ -967,8 +927,8 @@
       "enTitle": "Bangladesh Export Processing Zones Authority(BEPZA)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৩টি পদ • শেষ: ২৪ ডিসে • bepza.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 3 openings • Ends: 24 Dec • bepza.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://bepza.teletalk.com.bd/bepza202611/"
     },
     {
@@ -979,8 +939,8 @@
       "enTitle": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬২টি পদ • শেষ: ২৪ ডিসে • biam.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 62 openings • Ends: 24 Dec • biam.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://biam.teletalk.com.bd/biam2026/"
     },
     {
@@ -991,8 +951,8 @@
       "enTitle": "Bangladesh Inland Water Transport Corporation BIWTC",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৪টি পদ • শেষ: ২৪ ডিসে • biwtc.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 4 openings • Ends: 24 Dec • biwtc.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://biwtc.teletalk.com.bd/"
     },
     {
@@ -1003,8 +963,8 @@
       "enTitle": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৪টি পদ • শেষ: ২৪ ডিসে • divcombsl.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 4 openings • Ends: 24 Dec • divcombsl.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://divcombsl.teletalk.com.bd/"
     },
     {
@@ -1015,8 +975,8 @@
       "enTitle": "Civil Surgeon Office, Sylhet (CSSYLHET)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৮টি পদ • শেষ: ২৫ ডিসে • cssylhet.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 8 openings • Ends: 25 Dec • cssylhet.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/"
     },
     {
@@ -1027,8 +987,8 @@
       "enTitle": "Customs, Excise & VAT Commissionerate, Sylhet(SYLVAT)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ২টি পদ • শেষ: ২৮ ডিসে • sylvat.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 2 openings • Ends: 28 Dec • sylvat.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://sylvat.teletalk.com.bd/"
     },
     {
@@ -1039,8 +999,8 @@
       "enTitle": "Office of the Postmaster General, Central Circle(PMGCC)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬৯টি পদ • শেষ: ৩০ ডিসে • pmgcc.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 69 openings • Ends: 30 Dec • pmgcc.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://pmgcc.teletalk.com.bd/"
     },
     {
@@ -1051,8 +1011,8 @@
       "enTitle": "Tax Zone-8 (TAX8)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬টি পদ • শেষ: ৩০ ডিসে • tax8.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 6 openings • Ends: 30 Dec • tax8.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://tax8.teletalk.com.bd/"
     },
     {
@@ -1063,8 +1023,8 @@
       "enTitle": "Bangladesh Bureau of Statistics (BBS)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১৭টি পদ • শেষ: ৩১ ডিসে • bbs.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 17 openings • Ends: 31 Dec • bbs.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://bbs.teletalk.com.bd/"
     },
     {
@@ -1075,8 +1035,8 @@
       "enTitle": "Civil Surgeon Office, Jashore(CSJASHORE)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১৯৯টি পদ • শেষ: ৩১ ডিসে • csjashore.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 199 openings • Ends: 31 Dec • csjashore.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://csjashore.teletalk.com.bd/"
     },
     {
@@ -1087,8 +1047,8 @@
       "enTitle": "DC Office Jashore(DCJASHORE)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ২টি পদ • শেষ: ৩১ ডিসে • dcjashore.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 2 openings • Ends: 31 Dec • dcjashore.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://dcjashore.teletalk.com.bd/dcjashore202611/"
     },
     {
@@ -1099,8 +1059,8 @@
       "enTitle": "DC Office Rajshahi (DCRAJSHAHI)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৩টি পদ • শেষ: ৩১ ডিসে • dcrajshahi.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 3 openings • Ends: 31 Dec • dcrajshahi.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://dcrajshahi.teletalk.com.bd/"
     },
     {
@@ -1111,8 +1071,8 @@
       "enTitle": "Directorate of Madrasha Education(DME)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৫টি পদ • শেষ: ৩১ ডিসে • dme.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 5 openings • Ends: 31 Dec • dme.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://dme.teletalk.com.bd/dme_2026/"
     },
     {
@@ -1123,9 +1083,33 @@
       "enTitle": "Health Engineering Department (HED)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৩৮৬টি পদ • শেষ: ৩১ ডিসে • hed.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 386 openings • Ends: 31 Dec • hed.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২২ ডিসে",
-      "timeEn": "22 Dec",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
       "url": "https://hed.teletalk.com.bd/hed2026/"
+    },
+    {
+      "id": "live_4770fea057",
+      "category": "circular",
+      "code": "DCKC",
+      "bnTitle": "DC Office khagrachhari ( DCKC )",
+      "enTitle": "DC Office khagrachhari ( DCKC )",
+      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১টি পদ • শেষ: ২ জানু • dckc.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Active recruitment circular • 1 opening • Ends: 2 Jan • dckc.teletalk.com.bd. Tap to open official portal.",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
+      "url": "https://dckc.teletalk.com.bd/dckc_2024_2026/"
+    },
+    {
+      "id": "live_f9d227f89a",
+      "category": "circular",
+      "code": "DCSHARIATPUR",
+      "bnTitle": "DC Office Shariatpur(DCSHARIATPUR)",
+      "enTitle": "DC Office Shariatpur(DCSHARIATPUR)",
+      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬টি পদ • শেষ: ৪ জানু • dcshariatpur.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Active recruitment circular • 6 openings • Ends: 4 Jan • dcshariatpur.teletalk.com.bd. Tap to open official portal.",
+      "timeBn": "২৩ ডিসে",
+      "timeEn": "23 Dec",
+      "url": "https://dcshariatpur.teletalk.com.bd/"
     }
   ]
 }
