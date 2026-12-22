@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:51:43+06:00",
+  "updatedAt": "2026-12-22T15:46:20+06:00",
   "notified": [
     "a",
     "acc",
@@ -304,7 +304,7 @@
       "deadline": "2026-12-24",
       "startDate": "2026-12-01",
       "posts": 62,
-      "checkedAt": "2026-12-21"
+      "checkedAt": "2026-12-22"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1019?jobId=15575": {
       "url": "https://biam.teletalk.com.bd/biam2026/",
@@ -371,10 +371,10 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15453": {
       "url": "https://pmgcc.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-30",
+      "startDate": "2026-11-30",
       "posts": 69,
-      "checkedAt": "2026-12-19"
+      "checkedAt": "2026-12-22"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15474": {
       "url": "https://pmgcc.teletalk.com.bd/",
@@ -763,6 +763,13 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/729?jobId=15679": {
       "url": "https://hed.teletalk.com.bd/hed2026/",
+      "deadline": "2026-12-31",
+      "startDate": "2026-12-10",
+      "posts": 386,
+      "checkedAt": "2026-12-22"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/729?jobId=15681": {
+      "url": "https://hed.teletalk.com.bd/",
       "deadline": "2026-12-31",
       "startDate": "2026-12-10",
       "posts": 386,
