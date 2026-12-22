@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:45:14+06:00",
+  "updatedAt": "2026-12-22T21:40:51+06:00",
   "notified": [
     "a",
     "acc",
@@ -535,7 +535,7 @@
       "deadline": "2026-12-24",
       "startDate": "2026-11-25",
       "posts": 4,
-      "checkedAt": "2026-12-21"
+      "checkedAt": "2026-12-22"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/339?jobId=15703": {
       "url": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
@@ -602,8 +602,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15651": {
       "url": "https://acc.teletalk.com.bd/acc_2026/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-31",
+      "startDate": "2026-12-09",
       "posts": 8,
       "checkedAt": "2026-12-22"
     },
