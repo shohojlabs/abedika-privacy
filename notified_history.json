@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:45:58+06:00",
+  "updatedAt": "2026-12-23T21:42:10+06:00",
   "notified": [
     "a",
     "acc",
@@ -315,7 +315,7 @@
       "deadline": "2026-12-24",
       "startDate": "2026-12-01",
       "posts": 62,
-      "checkedAt": "2026-12-22"
+      "checkedAt": "2026-12-23"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1034?jobId=15673": {
       "url": "https://dme.teletalk.com.bd/dme_2026/",
@@ -379,6 +379,13 @@
       "startDate": "2026-11-30",
       "posts": 69,
       "checkedAt": "2026-12-22"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15447": {
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "",
+      "startDate": "",
+      "posts": 69,
+      "checkedAt": "2026-12-23"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15453": {
       "url": "https://pmgcc.teletalk.com.bd/",
@@ -528,6 +535,13 @@
       "checkedAt": "2026-12-21"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15870": {
+      "url": "https://ccffd.teletalk.com.bd/",
+      "deadline": "2027-01-14",
+      "startDate": "2026-12-24",
+      "posts": 5,
+      "checkedAt": "2026-12-23"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15873": {
       "url": "https://ccffd.teletalk.com.bd/",
       "deadline": "2027-01-14",
       "startDate": "2026-12-24",
