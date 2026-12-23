@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-23T12:48:29+06:00",
+  "updatedAt": "2026-12-23T15:43:02+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -789,6 +789,22 @@
       "startDate": "",
       "deadline": "",
       "posts": 14,
+      "pinned": false,
+      "isUpcoming": false,
+      "isLive": true
+    },
+    {
+      "badge": "CC",
+      "domain": "ccffd.teletalk.com.bd",
+      "url": "https://ccffd.teletalk.com.bd/",
+      "code": "CCFFD",
+      "bnTitle": "Office of the Chief Conservator of Forests(CCFFD)",
+      "enTitle": "Office of the Chief Conservator of Forests(CCFFD)",
+      "bnSub": "৫টি পদ • ccffd.teletalk.com.bd",
+      "enSub": "5 openings • ccffd.teletalk.com.bd",
+      "startDate": "",
+      "deadline": "",
+      "posts": 5,
       "pinned": false,
       "isUpcoming": false,
       "isLive": true

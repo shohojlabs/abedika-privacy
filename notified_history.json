@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:51:04+06:00",
+  "updatedAt": "2026-12-23T15:45:00+06:00",
   "notified": [
     "a",
     "acc",
@@ -23,6 +23,7 @@
     "brri",
     "c",
     "ccb",
+    "ccffd",
     "chemistry",
     "ciid",
     "co",
@@ -119,6 +120,7 @@
     "t:healthengineeringdepartment",
     "t:maguradistrict",
     "t:naraildistric",
+    "t:officeofthechiefconservatorofforests",
     "t:officeofthecommandantrrfrangpur",
     "t:officeoftherangedeputyinspectorgeneralchattogram",
     "t:officeoftherangedeputyinspectorgeneralkeshabpurr",
@@ -165,6 +167,7 @@
     "brri": "2026-12-19",
     "c": "2026-12-19",
     "ccb": "2026-12-19",
+    "ccffd": "2026-12-23",
     "chemistry": "2026-12-19",
     "ciid": "2026-12-21",
     "co": "2026-12-19",
@@ -261,6 +264,7 @@
     "t:healthengineeringdepartment": "2026-12-19",
     "t:maguradistrict": "2026-12-20",
     "t:naraildistric": "2026-12-19",
+    "t:officeofthechiefconservatorofforests": "2026-12-23",
     "t:officeofthecommandantrrfrangpur": "2026-12-19",
     "t:officeoftherangedeputyinspectorgeneralchattogram": "2026-12-19",
     "t:officeoftherangedeputyinspectorgeneralkeshabpurr": "2026-12-19",
@@ -509,6 +513,13 @@
       "posts": 9,
       "checkedAt": "2026-12-21"
     },
+    "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15870": {
+      "url": "https://ccffd.teletalk.com.bd/",
+      "deadline": "",
+      "startDate": "",
+      "posts": 5,
+      "checkedAt": "2026-12-23"
+    },
     "https://alljobs.teletalk.com.bd/jobs/government/274?jobId=15848": {
       "url": "https://biwta.teletalk.com.bd/",
       "deadline": "2027-01-20",
@@ -535,6 +546,13 @@
       "deadline": "2027-01-20",
       "startDate": "2026-12-22",
       "posts": 17,
+      "checkedAt": "2026-12-23"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/277?jobId=15408": {
+      "url": "https://biwtc.teletalk.com.bd/",
+      "deadline": "",
+      "startDate": "",
+      "posts": 4,
       "checkedAt": "2026-12-23"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/277?jobId=15409": {
