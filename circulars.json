@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-23T00:37:28+06:00",
+  "updatedAt": "2026-12-23T12:48:29+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -808,6 +808,38 @@
       "pinned": false,
       "isUpcoming": false,
       "isLive": true
+    },
+    {
+      "badge": "DC",
+      "domain": "dcsylhet.teletalk.com.bd",
+      "url": "https://dcsylhet.teletalk.com.bd/",
+      "code": "DCSYLHET",
+      "bnTitle": "DC Office SYLHET (DCSYLHET)",
+      "enTitle": "DC Office SYLHET (DCSYLHET)",
+      "bnSub": "২টি পদ • শুরু: ২৪ ডিসে • শেষ: ১৩ জানু • dcsylhet.teletalk.com.bd",
+      "enSub": "2 openings • Starts: 24 Dec • Ends: 13 Jan • dcsylhet.teletalk.com.bd",
+      "startDate": "2026-12-24",
+      "deadline": "2027-01-13",
+      "posts": 2,
+      "pinned": false,
+      "isUpcoming": true,
+      "isLive": false
+    },
+    {
+      "badge": "ZP",
+      "domain": "zpngn.teletalk.com.bd",
+      "url": "https://zpngn.teletalk.com.bd/",
+      "code": "ZPNGN",
+      "bnTitle": "Zila Parishad, Naogaon(ZPNGN)",
+      "enTitle": "Zila Parishad, Naogaon(ZPNGN)",
+      "bnSub": "২টি পদ • শুরু: ৪ জানু • শেষ: ১১ ফেব্রু • zpngn.teletalk.com.bd",
+      "enSub": "2 openings • Starts: 4 Jan • Ends: 11 Feb • zpngn.teletalk.com.bd",
+      "startDate": "2027-01-04",
+      "deadline": "2027-02-11",
+      "posts": 2,
+      "pinned": false,
+      "isUpcoming": true,
+      "isLive": false
     }
   ],
   "notifications": [
