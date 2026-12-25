@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-25T00:33:23+06:00",
+  "updatedAt": "2026-12-26T00:35:23+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -24,22 +24,6 @@
       "pinned": true,
       "isUpcoming": false,
       "isLive": false
-    },
-    {
-      "badge": "CS",
-      "domain": "cssylhet.teletalk.com.bd",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
-      "code": "CSSYLHET",
-      "bnTitle": "সিভিল সার্জনের কার্যালয়, সিলেট",
-      "enTitle": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "bnSub": "৮টি পদ • শেষ: ২৫ ডিসে • cssylhet.teletalk.com.bd",
-      "enSub": "8 openings • Ends: 25 Dec • cssylhet.teletalk.com.bd",
-      "startDate": "2026-11-26",
-      "deadline": "2026-12-25",
-      "posts": 8,
-      "pinned": false,
-      "isUpcoming": false,
-      "isLive": true
     },
     {
       "badge": "SY",
@@ -764,40 +748,16 @@
   ],
   "notifications": [
     {
-      "id": "dl_cssylhet_2026-12-25",
-      "category": "deadline",
-      "code": "CSSYLHET",
-      "bnTitle": "সিভিল সার্জনের কার্যালয়, সিলেট — সময় শেষের পথে",
-      "enTitle": "Civil Surgeon Office, Sylhet (CSSYLHET) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৫ ডিসে (আজই শেষ!)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 25 Dec (Ends today!). Tap to apply.",
-      "timeBn": "আজই শেষ!",
-      "timeEn": "Ends today!",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/"
-    },
-    {
       "id": "dl_sylvat_2026-12-28",
       "category": "deadline",
       "code": "SYLVAT",
       "bnTitle": "Customs, Excise & VAT Commissionerate, Sylhet(SYLVAT) — সময় শেষের পথে",
       "enTitle": "Customs, Excise & VAT Commissionerate, Sylhet(SYLVAT) — Closing Soon",
-      "bnBody": "আবেদনের শেষ তারিখ: ২৮ ডিসে (মাত্র ৩ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Application deadline: 28 Dec (3 day(s) left). Tap to apply.",
-      "timeBn": "মাত্র ৩ দিন বাকি",
-      "timeEn": "3 day(s) left",
+      "bnBody": "আবেদনের শেষ তারিখ: ২৮ ডিসে (মাত্র ২ দিন বাকি)। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Application deadline: 28 Dec (2 day(s) left). Tap to apply.",
+      "timeBn": "মাত্র ২ দিন বাকি",
+      "timeEn": "2 day(s) left",
       "url": "https://sylvat.teletalk.com.bd/"
-    },
-    {
-      "id": "live_9c4a77b3c7",
-      "category": "circular",
-      "code": "CSSYLHET",
-      "bnTitle": "সিভিল সার্জনের কার্যালয়, সিলেট",
-      "enTitle": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৮টি পদ • শেষ: ২৫ ডিসে • cssylhet.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
-      "enBody": "Active recruitment circular • 8 openings • Ends: 25 Dec • cssylhet.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/"
     },
     {
       "id": "live_34fbeb329a",
@@ -807,8 +767,8 @@
       "enTitle": "Customs, Excise & VAT Commissionerate, Sylhet(SYLVAT)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ২টি পদ • শেষ: ২৮ ডিসে • sylvat.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 2 openings • Ends: 28 Dec • sylvat.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://sylvat.teletalk.com.bd/"
     },
     {
@@ -819,8 +779,8 @@
       "enTitle": "Office of the Postmaster General, Central Circle(PMGCC)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬৯টি পদ • শেষ: ৩০ ডিসে • pmgcc.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 69 openings • Ends: 30 Dec • pmgcc.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://pmgcc.teletalk.com.bd/"
     },
     {
@@ -831,8 +791,8 @@
       "enTitle": "Tax Zone-8 (TAX8)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬টি পদ • শেষ: ৩০ ডিসে • tax8.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 6 openings • Ends: 30 Dec • tax8.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://tax8.teletalk.com.bd/"
     },
     {
@@ -843,8 +803,8 @@
       "enTitle": "Bangladesh Bureau of Statistics (BBS)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১৭টি পদ • শেষ: ৩১ ডিসে • bbs.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 17 openings • Ends: 31 Dec • bbs.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://bbs.teletalk.com.bd/"
     },
     {
@@ -855,8 +815,8 @@
       "enTitle": "Civil Surgeon Office, Jashore(CSJASHORE)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১৯৯টি পদ • শেষ: ৩১ ডিসে • csjashore.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 199 openings • Ends: 31 Dec • csjashore.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://csjashore.teletalk.com.bd/"
     },
     {
@@ -867,8 +827,8 @@
       "enTitle": "DC Office Jashore(DCJASHORE)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ২টি পদ • শেষ: ৩১ ডিসে • dcjashore.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 2 openings • Ends: 31 Dec • dcjashore.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://dcjashore.teletalk.com.bd/dcjashore202611/"
     },
     {
@@ -879,8 +839,8 @@
       "enTitle": "DC Office Rajshahi (DCRAJSHAHI)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৩টি পদ • শেষ: ৩১ ডিসে • dcrajshahi.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 3 openings • Ends: 31 Dec • dcrajshahi.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://dcrajshahi.teletalk.com.bd/"
     },
     {
@@ -891,8 +851,8 @@
       "enTitle": "Directorate of Madrasha Education(DME)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৫টি পদ • শেষ: ৩১ ডিসে • dme.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 5 openings • Ends: 31 Dec • dme.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://dme.teletalk.com.bd/dme_2026/"
     },
     {
@@ -903,8 +863,8 @@
       "enTitle": "Health Engineering Department (HED)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৩৮৬টি পদ • শেষ: ৩১ ডিসে • hed.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 386 openings • Ends: 31 Dec • hed.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://hed.teletalk.com.bd/hed2026/"
     },
     {
@@ -915,8 +875,8 @@
       "enTitle": "DC Office khagrachhari ( DCKC )",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১টি পদ • শেষ: ২ জানু • dckc.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 1 opening • Ends: 2 Jan • dckc.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://dckc.teletalk.com.bd/dckc_2024_2026/"
     },
     {
@@ -927,8 +887,8 @@
       "enTitle": "DC Office Shariatpur(DCSHARIATPUR)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৬টি পদ • শেষ: ৪ জানু • dcshariatpur.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 6 openings • Ends: 4 Jan • dcshariatpur.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://dcshariatpur.teletalk.com.bd/"
     },
     {
@@ -939,8 +899,8 @@
       "enTitle": "Bangladesh Competition Commission(CCB)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৪টি পদ • শেষ: ৫ জানু • ccb.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 4 openings • Ends: 5 Jan • ccb.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://ccb.teletalk.com.bd/"
     },
     {
@@ -951,8 +911,8 @@
       "enTitle": "Sadharan Bima Corporation(SBC)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৩টি পদ • শেষ: ৫ জানু • sbc.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 3 openings • Ends: 5 Jan • sbc.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://sbc.teletalk.com.bd/sbc2026/"
     },
     {
@@ -963,8 +923,8 @@
       "enTitle": "Geological Survey of Bangladesh (GSB)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ২১টি পদ • শেষ: ৬ জানু • gsb.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 21 openings • Ends: 6 Jan • gsb.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://gsb.teletalk.com.bd/"
     },
     {
@@ -975,8 +935,8 @@
       "enTitle": "Office of the Commandant (Additional DIG) RRF,RANGPUR(RRFRANG)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ২টি পদ • শেষ: ৭ জানু • rrfrangpur.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 2 openings • Ends: 7 Jan • rrfrangpur.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/"
     },
     {
@@ -987,8 +947,8 @@
       "enTitle": "Bangladesh Army ,Controller of Civilian Personnel(BACCP)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১টি পদ • শেষ: ৮ জানু • baccp.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 1 opening • Ends: 8 Jan • baccp.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://baccp.teletalk.com.bd/baccp202610/"
     },
     {
@@ -999,8 +959,8 @@
       "enTitle": "Narail Distric (DCNARAIL)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৫টি পদ • শেষ: ৮ জানু • dcnarail.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 5 openings • Ends: 8 Jan • dcnarail.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://dcnarail.teletalk.com.bd/"
     },
     {
@@ -1011,8 +971,8 @@
       "enTitle": "Office of the Range Deputy Inspector General (DIG) , Chattogram(DIGCTG)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১টি পদ • শেষ: ৮ জানু • digctg.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 1 opening • Ends: 8 Jan • digctg.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://digctg.teletalk.com.bd/"
     },
     {
@@ -1023,8 +983,8 @@
       "enTitle": "District Council, Kushtia(DCKUSHTIA)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ৫টি পদ • শেষ: ১০ জানু • dckushtia.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 5 openings • Ends: 10 Jan • dckushtia.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://dckushtia.teletalk.com.bd/dckushtia2026/"
     },
     {
@@ -1035,8 +995,8 @@
       "enTitle": "Ministry of Religious Affairs (MORA)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১০টি পদ • শেষ: ১০ জানু • mora.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 10 openings • Ends: 10 Jan • mora.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://mora.teletalk.com.bd/"
     },
     {
@@ -1047,8 +1007,8 @@
       "enTitle": "Bangladesh Rice Research Institute (BRRI)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ২১টি পদ • শেষ: ১১ জানু • brri.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 21 openings • Ends: 11 Jan • brri.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://brri.teletalk.com.bd/"
     },
     {
@@ -1059,9 +1019,33 @@
       "enTitle": "Dept of Public Health Engineering (DPHE)",
       "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১টি পদ • শেষ: ১২ জানু • dphe.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
       "enBody": "Active recruitment circular • 1 opening • Ends: 12 Jan • dphe.teletalk.com.bd. Tap to open official portal.",
-      "timeBn": "২৫ ডিসে",
-      "timeEn": "25 Dec",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
       "url": "https://dphe.teletalk.com.bd/"
+    },
+    {
+      "id": "live_e4b777719a",
+      "category": "circular",
+      "code": "MINLANDIR",
+      "bnTitle": "ভূমি মন্ত্রণালয় (MINLANDIR)",
+      "enTitle": "Ministry of Land (MINLANDIR)",
+      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ১টি পদ • শেষ: ১২ জানু • minlandir.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Active recruitment circular • 1 opening • Ends: 12 Jan • minlandir.teletalk.com.bd. Tap to open official portal.",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
+      "url": "https://minlandir.teletalk.com.bd/"
+    },
+    {
+      "id": "live_77bef4313f",
+      "category": "circular",
+      "code": "DCSYLHET",
+      "bnTitle": "DC Office SYLHET (DCSYLHET)",
+      "enTitle": "DC Office SYLHET (DCSYLHET)",
+      "bnBody": "চলমান নিয়োগ বিজ্ঞপ্তি • ২টি পদ • শেষ: ১৩ জানু • dcsylhet.teletalk.com.bd। সরাসরি আবেদন করতে ট্যাপ করুন।",
+      "enBody": "Active recruitment circular • 2 openings • Ends: 13 Jan • dcsylhet.teletalk.com.bd. Tap to open official portal.",
+      "timeBn": "২৬ ডিসে",
+      "timeEn": "26 Dec",
+      "url": "https://dcsylhet.teletalk.com.bd/"
     }
   ]
 }
