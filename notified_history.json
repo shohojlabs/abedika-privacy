@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:29:38+06:00",
+  "updatedAt": "2026-12-25T06:42:28+06:00",
   "notified": [
     "a",
     "acc",
@@ -903,6 +903,13 @@
       "checkedAt": "2026-12-19"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15781": {
+      "url": "https://bbs.teletalk.com.bd/",
+      "deadline": "2026-12-31",
+      "startDate": "2026-12-17",
+      "posts": 17,
+      "checkedAt": "2026-12-25"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15788": {
       "url": "https://bbs.teletalk.com.bd/",
       "deadline": "2026-12-31",
       "startDate": "2026-12-17",
