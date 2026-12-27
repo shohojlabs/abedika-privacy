@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:41:17+06:00",
+  "updatedAt": "2026-12-27T15:30:39+06:00",
   "notified": [
     "a",
     "acc",
@@ -72,6 +72,7 @@
     "lged",
     "m",
     "mathematics",
+    "mbcmlp",
     "minlandir",
     "mora",
     "msw",
@@ -121,6 +122,7 @@
     "t:fenidistric",
     "t:healthengineeringdepartment",
     "t:maguradistrict",
+    "t:mosquebasedchildandmassliteracyprogram",
     "t:naraildistric",
     "t:officeofthechiefconservatorofforests",
     "t:officeofthecommandantrrfrangpur",
@@ -218,6 +220,7 @@
     "lged": "2026-12-19",
     "m": "2026-12-19",
     "mathematics": "2026-12-19",
+    "mbcmlp": "2026-12-27",
     "minlandir": "2026-12-19",
     "mora": "2026-12-19",
     "msw": "2026-12-19",
@@ -267,6 +270,7 @@
     "t:fenidistric": "2026-12-19",
     "t:healthengineeringdepartment": "2026-12-19",
     "t:maguradistrict": "2026-12-20",
+    "t:mosquebasedchildandmassliteracyprogram": "2026-12-27",
     "t:naraildistric": "2026-12-19",
     "t:officeofthechiefconservatorofforests": "2026-12-23",
     "t:officeofthecommandantrrfrangpur": "2026-12-19",
@@ -865,6 +869,13 @@
       "deadline": "2027-01-14",
       "startDate": "2026-12-15",
       "posts": 24,
+      "checkedAt": "2026-12-27"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/772?jobId=15877": {
+      "url": "https://mbcmlp.teletalk.com.bd/",
+      "deadline": "",
+      "startDate": "",
+      "posts": 7,
       "checkedAt": "2026-12-27"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/799?jobId=15776": {
