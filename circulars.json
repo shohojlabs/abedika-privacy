@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-27T00:29:19+06:00",
+  "updatedAt": "2026-12-27T12:39:32+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -728,6 +728,22 @@
       "pinned": false,
       "isUpcoming": false,
       "isLive": true
+    },
+    {
+      "badge": "ZP",
+      "domain": "zpjph.teletalk.com.bd",
+      "url": "https://zpjph.teletalk.com.bd/",
+      "code": "ZPJPH",
+      "bnTitle": "Zila Parishad, Joypurhat(ZPJPH)",
+      "enTitle": "Zila Parishad, Joypurhat(ZPJPH)",
+      "bnSub": "৩টি পদ • শুরু: ৪ জানু • শেষ: ৩১ জানু • zpjph.teletalk.com.bd",
+      "enSub": "3 openings • Starts: 4 Jan • Ends: 31 Jan • zpjph.teletalk.com.bd",
+      "startDate": "2027-01-04",
+      "deadline": "2027-01-31",
+      "posts": 3,
+      "pinned": false,
+      "isUpcoming": true,
+      "isLive": false
     },
     {
       "badge": "ZP",
