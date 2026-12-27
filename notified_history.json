@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:30:39+06:00",
+  "updatedAt": "2026-12-27T21:27:24+06:00",
   "notified": [
     "a",
     "acc",
@@ -472,6 +472,13 @@
       "posts": 2,
       "checkedAt": "2026-12-27"
     },
+    "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15842": {
+      "url": "https://djmu.teletalk.com.bd/",
+      "deadline": "2027-01-20",
+      "startDate": "2026-12-20",
+      "posts": 6,
+      "checkedAt": "2026-12-27"
+    },
     "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15843": {
       "url": "https://djmu.teletalk.com.bd/",
       "deadline": "2027-01-20",
@@ -873,8 +880,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/772?jobId=15877": {
       "url": "https://mbcmlp.teletalk.com.bd/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2027-01-27",
+      "startDate": "2026-12-28",
       "posts": 7,
       "checkedAt": "2026-12-27"
     },

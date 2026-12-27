@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-27T15:29:10+06:00",
+  "updatedAt": "2026-12-27T21:25:29+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -714,22 +714,6 @@
       "isLive": true
     },
     {
-      "badge": "MB",
-      "domain": "mbcmlp.teletalk.com.bd",
-      "url": "https://mbcmlp.teletalk.com.bd/",
-      "code": "MBCMLP",
-      "bnTitle": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
-      "enTitle": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
-      "bnSub": "৭টি পদ • mbcmlp.teletalk.com.bd",
-      "enSub": "7 openings • mbcmlp.teletalk.com.bd",
-      "startDate": "",
-      "deadline": "",
-      "posts": 7,
-      "pinned": false,
-      "isUpcoming": false,
-      "isLive": true
-    },
-    {
       "badge": "TA",
       "domain": "tax10.teletalk.com.bd",
       "url": "https://tax10.teletalk.com.bd/",
@@ -744,6 +728,22 @@
       "pinned": false,
       "isUpcoming": false,
       "isLive": true
+    },
+    {
+      "badge": "MB",
+      "domain": "mbcmlp.teletalk.com.bd",
+      "url": "https://mbcmlp.teletalk.com.bd/",
+      "code": "MBCMLP",
+      "bnTitle": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
+      "enTitle": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
+      "bnSub": "৭টি পদ • শুরু: ২৮ ডিসে • শেষ: ২৭ জানু • mbcmlp.teletalk.com.bd",
+      "enSub": "7 openings • Starts: 28 Dec • Ends: 27 Jan • mbcmlp.teletalk.com.bd",
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-27",
+      "posts": 7,
+      "pinned": false,
+      "isUpcoming": true,
+      "isLive": false
     },
     {
       "badge": "ZP",
