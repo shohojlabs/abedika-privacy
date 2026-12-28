@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-28T00:29:59+06:00",
+  "updatedAt": "2026-12-28T13:05:37+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -744,6 +744,22 @@
       "pinned": false,
       "isUpcoming": false,
       "isLive": true
+    },
+    {
+      "badge": "BI",
+      "domain": "biwtc.teletalk.com.bd",
+      "url": "https://biwtc.teletalk.com.bd/",
+      "code": "BIWTC",
+      "bnTitle": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্পোরেশন (BIWTC)",
+      "enTitle": "Bangladesh Inland Water Transport Corporation BIWTC",
+      "bnSub": "২টি পদ • শুরু: ২৯ ডিসে • শেষ: ২৮ জানু • biwtc.teletalk.com.bd",
+      "enSub": "2 openings • Starts: 29 Dec • Ends: 28 Jan • biwtc.teletalk.com.bd",
+      "startDate": "2026-12-29",
+      "deadline": "2027-01-28",
+      "posts": 2,
+      "pinned": false,
+      "isUpcoming": true,
+      "isLive": false
     },
     {
       "badge": "ZP",
