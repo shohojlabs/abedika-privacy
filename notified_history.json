@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:31:38+06:00",
+  "updatedAt": "2026-12-28T06:42:46+06:00",
   "notified": [
     "a",
     "acc",
@@ -320,8 +320,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1047?jobId=15874": {
       "url": "https://zpjph.teletalk.com.bd/zpjph2026/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2027-01-31",
+      "startDate": "2027-01-04",
       "posts": 3,
       "checkedAt": "2026-12-28"
     },
