@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:46:59+06:00",
+  "updatedAt": "2026-12-29T21:42:48+06:00",
   "notified": [
     "a",
     "acc",
@@ -429,6 +429,13 @@
       "startDate": "2026-11-30",
       "posts": 69,
       "checkedAt": "2026-12-28"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15470": {
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-30",
+      "startDate": "2026-11-30",
+      "posts": 69,
+      "checkedAt": "2026-12-29"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15474": {
       "url": "https://pmgcc.teletalk.com.bd/",
@@ -865,6 +872,13 @@
       "checkedAt": "2026-12-29"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/635?jobId=15891": {
+      "url": "https://dscc.teletalk.com.bd/",
+      "deadline": "2027-01-20",
+      "startDate": "2026-12-30",
+      "posts": 11,
+      "checkedAt": "2026-12-29"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/635?jobId=15894": {
       "url": "https://dscc.teletalk.com.bd/",
       "deadline": "2027-01-20",
       "startDate": "2026-12-30",
