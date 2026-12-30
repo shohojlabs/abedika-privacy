@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:54:39+06:00",
+  "updatedAt": "2026-12-30T15:44:48+06:00",
   "notified": [
     "a",
     "acc",
@@ -317,8 +317,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/1034?jobId=15674": {
       "url": "https://dme.teletalk.com.bd/dme_2026/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2026-12-31",
+      "startDate": "2026-12-10",
       "posts": 5,
       "checkedAt": "2026-12-30"
     },
@@ -877,8 +877,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/635?jobId=15886": {
       "url": "https://dscc.teletalk.com.bd/dscc15/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2027-01-20",
+      "startDate": "2026-12-30",
       "posts": 11,
       "checkedAt": "2026-12-30"
     },
