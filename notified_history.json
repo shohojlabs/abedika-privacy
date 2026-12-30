@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:33:13+06:00",
+  "updatedAt": "2026-12-30T12:54:39+06:00",
   "notified": [
     "a",
     "acc",
@@ -312,6 +312,13 @@
       "url": "https://dme.teletalk.com.bd/dme_2026/",
       "deadline": "2026-12-31",
       "startDate": "2026-12-10",
+      "posts": 5,
+      "checkedAt": "2026-12-30"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/1034?jobId=15674": {
+      "url": "https://dme.teletalk.com.bd/dme_2026/",
+      "deadline": "",
+      "startDate": "",
       "posts": 5,
       "checkedAt": "2026-12-30"
     },
@@ -649,7 +656,7 @@
       "deadline": "2027-01-28",
       "startDate": "2026-12-29",
       "posts": 2,
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-30"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/339?jobId=15703": {
       "url": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
@@ -867,6 +874,13 @@
       "startDate": "2026-12-14",
       "posts": 7,
       "checkedAt": "2026-12-21"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/635?jobId=15886": {
+      "url": "https://dscc.teletalk.com.bd/dscc15/",
+      "deadline": "",
+      "startDate": "",
+      "posts": 11,
+      "checkedAt": "2026-12-30"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/635?jobId=15887": {
       "url": "https://dscc.teletalk.com.bd/",
