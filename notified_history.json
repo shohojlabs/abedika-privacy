@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:46:17+06:00",
+  "updatedAt": "2026-12-31T12:56:30+06:00",
   "notified": [
     "a",
     "acc",
@@ -52,6 +52,7 @@
     "digctg",
     "digraj",
     "divcombsl",
+    "divctg",
     "djmu",
     "dme",
     "dphe",
@@ -110,6 +111,7 @@
     "t:bangladeshinlandwatertransportauthoritybiwta",
     "t:bangladeshinlandwatertransportcorporationbiwtc",
     "t:bangladeshparjatancorporation",
+    "t:chattogramdivision",
     "t:civilsurgeonofficemunshiganj",
     "t:customsexcisevatcommissioneratesylhet",
     "t:customsintelligenceinvestigationdirectorate",
@@ -208,6 +210,7 @@
     "digctg": "2026-12-19",
     "digraj": "2026-12-19",
     "divcombsl": "2026-12-19",
+    "divctg": "2026-12-31",
     "djmu": "2026-12-20",
     "dme": "2026-12-19",
     "dphe": "2026-12-19",
@@ -266,6 +269,7 @@
     "t:bangladeshinlandwatertransportauthoritybiwta": "2026-12-22",
     "t:bangladeshinlandwatertransportcorporationbiwtc": "2026-12-19",
     "t:bangladeshparjatancorporation": "2026-12-31",
+    "t:chattogramdivision": "2026-12-31",
     "t:civilsurgeonofficemunshiganj": "2026-12-31",
     "t:customsexcisevatcommissioneratesylhet": "2026-12-19",
     "t:customsintelligenceinvestigationdirectorate": "2026-12-21",
@@ -794,6 +798,13 @@
       "deadline": "2027-01-14",
       "startDate": "2026-12-15",
       "posts": 2,
+      "checkedAt": "2026-12-31"
+    },
+    "https://alljobs.teletalk.com.bd/jobs/government/618?jobId=15913": {
+      "url": "https://divctg.teletalk.com.bd/divctg_2026/",
+      "deadline": "",
+      "startDate": "",
+      "posts": 5,
       "checkedAt": "2026-12-31"
     },
     "https://alljobs.teletalk.com.bd/jobs/government/627?jobId=15505": {

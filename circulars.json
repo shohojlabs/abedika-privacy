@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-31T09:43:51+06:00",
+  "updatedAt": "2026-12-31T12:54:25+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -757,6 +757,22 @@
       "startDate": "",
       "deadline": "",
       "posts": 14,
+      "pinned": false,
+      "isUpcoming": false,
+      "isLive": true
+    },
+    {
+      "badge": "DI",
+      "domain": "divctg.teletalk.com.bd",
+      "url": "https://divctg.teletalk.com.bd/divctg_2026/",
+      "code": "DIVCTG",
+      "bnTitle": "Chattogram Division (DIVCTG)",
+      "enTitle": "Chattogram Division (DIVCTG)",
+      "bnSub": "৫টি পদ • divctg.teletalk.com.bd",
+      "enSub": "5 openings • divctg.teletalk.com.bd",
+      "startDate": "",
+      "deadline": "",
+      "posts": 5,
       "pinned": false,
       "isUpcoming": false,
       "isLive": true
