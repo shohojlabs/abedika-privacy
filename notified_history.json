@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:56:30+06:00",
+  "updatedAt": "2026-12-31T15:46:29+06:00",
   "notified": [
     "a",
     "acc",
@@ -802,8 +802,8 @@
     },
     "https://alljobs.teletalk.com.bd/jobs/government/618?jobId=15913": {
       "url": "https://divctg.teletalk.com.bd/divctg_2026/",
-      "deadline": "",
-      "startDate": "",
+      "deadline": "2027-01-18",
+      "startDate": "2027-01-04",
       "posts": 5,
       "checkedAt": "2026-12-31"
     },

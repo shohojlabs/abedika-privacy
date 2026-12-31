@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "alljobs.teletalk.com.bd + official *.teletalk.com.bd portals",
   "disclaimer": "Unofficial personal job helper feed. All links point directly to official *.teletalk.com.bd / *.gov.bd portals.",
-  "updatedAt": "2026-12-31T12:54:25+06:00",
+  "updatedAt": "2026-12-31T15:44:24+06:00",
   "notice": {
     "enabled": false,
     "bnText": "টেলিটক সার্ভার ব্যস্ত থাকলে রাত ১২টার পর আবেদন করার চেষ্টা করুন।",
@@ -762,22 +762,6 @@
       "isLive": true
     },
     {
-      "badge": "DI",
-      "domain": "divctg.teletalk.com.bd",
-      "url": "https://divctg.teletalk.com.bd/divctg_2026/",
-      "code": "DIVCTG",
-      "bnTitle": "Chattogram Division (DIVCTG)",
-      "enTitle": "Chattogram Division (DIVCTG)",
-      "bnSub": "৫টি পদ • divctg.teletalk.com.bd",
-      "enSub": "5 openings • divctg.teletalk.com.bd",
-      "startDate": "",
-      "deadline": "",
-      "posts": 5,
-      "pinned": false,
-      "isUpcoming": false,
-      "isLive": true
-    },
-    {
       "badge": "TA",
       "domain": "tax10.teletalk.com.bd",
       "url": "https://tax10.teletalk.com.bd/",
@@ -792,6 +776,22 @@
       "pinned": false,
       "isUpcoming": false,
       "isLive": true
+    },
+    {
+      "badge": "DI",
+      "domain": "divctg.teletalk.com.bd",
+      "url": "https://divctg.teletalk.com.bd/divctg_2026/",
+      "code": "DIVCTG",
+      "bnTitle": "Chattogram Division (DIVCTG)",
+      "enTitle": "Chattogram Division (DIVCTG)",
+      "bnSub": "৫টি পদ • শুরু: ৪ জানু • শেষ: ১৮ জানু • divctg.teletalk.com.bd",
+      "enSub": "5 openings • Starts: 4 Jan • Ends: 18 Jan • divctg.teletalk.com.bd",
+      "startDate": "2027-01-04",
+      "deadline": "2027-01-18",
+      "posts": 5,
+      "pinned": false,
+      "isUpcoming": true,
+      "isLive": false
     },
     {
       "badge": "ZP",
